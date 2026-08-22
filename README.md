@@ -6,7 +6,7 @@ Soy graduado en Economía y profesional de datos con experiencia en operaciones,
 
 Mi trayectoria profesional se ha desarrollado en Correos, donde he evolucionado desde puestos operativos y de responsabilidad hasta especializarme en el trabajo con datos. Desde 2022 he trabajado en HR Analytics, desarrollando experiencia en análisis y visualización de datos, y actualmente trabajo en la Dirección Comercial en proyectos relacionados con ingeniería de datos, automatización de procesos y desarrollo de aplicaciones en el entorno Microsoft Power Platform.
 
-Soy Máster en Data Science, Big Data & Business Analytics por la Universidad Complutense de Madrid, donde obtuve el reconocimiento al mejor proyecto de mi grupo.
+Cursé el Máster en Data Science, Big Data & Business Analytics por la Universidad Complutense de Madrid, donde obtuvimos el reconocimiento al mejor proyecto de nuestro grupo.
 
 Actualmente estoy orientando mi desarrollo profesional hacia Data Engineering y utilizando este espacio para construir proyectos relacionados con datos, automatización y desarrollo de soluciones.
 
