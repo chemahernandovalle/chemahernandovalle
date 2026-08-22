@@ -1,4 +1,4 @@
-# [Chema Hernando Valle]
+# Chema Hernando Valle
 
 ## Data & Analytics | Orientación hacia Data Engineering
 
